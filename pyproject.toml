@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leetcode-cli"
+version = "1.0.0"
+description = "LeetCode 本地刷题工具"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+leetcode = "leetcode_cli.commands:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["leetcode_cli*"]

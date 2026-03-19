@@ -1,0 +1,13 @@
+{
+  "leetcode_region": "cn",
+  "default_language": "cpp",
+  "problems_dir": "./problems",
+  "submissions_dir": "./submissions",
+  "cookie_file": "./cookie.txt",
+  "code_template": {
+    "python3": "class Solution:\n    def solve(self):\n        pass\n",
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    void solve() {\n        \n    }\n};\n",
+    "java": "class Solution {\n    public void solve() {\n        \n    }\n}\n"
+  },
+  "cookie": "gr_user_id=0b1cb024-d56b-4f86-b754-67fbccd781f8; a2873925c34ecbd2_gr_last_sent_cs1=nostalgic-murdockdyd; Hm_lvt_f0faad39bcf8471e3ab3ef70125152c3=1745022570,1745034378,1745058515,1745109502; a2873925c34ecbd2_gr_cs1=nostalgic-murdockdyd; sl-session=npj1Rg36vGkJ2U112N20Pg==; _c_WBKFRo=Xuez3OJ0kT2FhskkP9pir3Dlil8lpQwbjHxMbwpu; csrftoken=mRpywieQgODlp5scxiWMv5PPeswDhCQ3; aliyungf_tc=9a83fbcf2d5ae1c0db790d7b8c7dad09f2bf90987ec4ed49260b8ee32bd2e628; LEETCODE_SESSION=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfYXV0aF91c2VyX2lkIjoiNjU5NDE0MCIsIl9hdXRoX3VzZXJfYmFja2VuZCI6ImRqYW5nby5jb250cmliLmF1dGguYmFja2VuZHMuTW9kZWxCYWNrZW5kIiwiX2F1dGhfdXNlcl9oYXNoIjoiOGM1YTAyN2IzMjI0MjY4NmRkNDkyYzQwZTM0NDczZjRmNTEyMGI5ZThhOGI0ZGQ2NzNlNTMyZmVmNTExMGM0ZiIsImlkIjo2NTk0MTQwLCJlbWFpbCI6IjE2MTQ3Nzg3ODlAcXEuY29tIiwidXNlcm5hbWUiOiJub3N0YWxnaWMtbXVyZG9ja2R5ZCIsInVzZXJfc2x1ZyI6Im5vc3RhbGdpYy1tdXJkb2NrZHlkIiwiYXZhdGFyIjoiaHR0cHM6Ly9hc3NldHMubGVldGNvZGUuY24vYWxpeXVuLWxjLXVwbG9hZC91c2Vycy9ub3N0YWxnaWMtbXVyZG9ja2R5ZC9hdmF0YXJfMTcwMjEyMjY5Mi5wbmciLCJwaG9uZV92ZXJpZmllZCI6dHJ1ZSwiZGV2aWNlX2lkIjoiY2YyNWFlM2QwN2FjNWZiNGJhZGQ2YzM3MTIyZmZkZWYiLCJpcCI6IjIwMi4xMTkuNDguMjE3IiwiX3RpbWVzdGFtcCI6MTc3MzkwNjEwOS44OTg5ODgyLCJleHBpcmVkX3RpbWVfIjoxNzc2NDUyNDAwLCJ2ZXJzaW9uX2tleV8iOjIsImxhdGVzdF90aW1lc3RhbXBfIjoxNzczOTMzMjM0fQ.qc9IfQv7VKV84OCunhjs_eAp6wB_tyNgs1joc4fszNI; p_h5_u=995B71EF-4AE3-44C8-8B8F-F72E06A59C3B; p_h5_u=0DB91C07-277C-4202-AED0-B01396EE4697; selectedStreamLevel=HD; p_h5_u=971D5D80-4305-4834-B908-AC5003D612B6; selectedStreamLevel=HD; p_h5_u=323E6763-0F0F-4424-BF5B-7E6785BD55B6; selectedStreamLevel=HD; p_h5_u=D0E3A45A-7727-467E-A7C5-93C48CBFBE75; selectedStreamLevel=HD"
+}
